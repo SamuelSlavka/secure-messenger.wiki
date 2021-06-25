@@ -1,4 +1,3 @@
-Welcome to the slavkaone! 
 
 Following list contains setup instructions for server deployment.
 
