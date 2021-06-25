@@ -1,6 +1,6 @@
 Welcome to the slavkaone! 
 
-Following list contains setup instructions for local server deployment.
+Following list contains setup instructions for server deployment.
 
 * create file: **slavkaone/backend/src/constants.py** containing following
   * PK = [private key of your account with founds for contract deployment]
