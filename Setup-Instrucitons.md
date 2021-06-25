@@ -5,6 +5,7 @@ Following list contains setup instructions for server deployment.
 * create file: **slavkaone/backend/src/constants.py** containing following
   * PK = [private key of your account with founds for contract deployment]
   * PROVIDER = [http/s link to your node/provider]
+    * If your provider is not POA based remove middleware injection in **/slavkaone/backend/ethereum.py**
   * FLASK_ENV = 'production'
   * TESTING = False
   * DEBUG = False
