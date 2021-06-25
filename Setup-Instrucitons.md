@@ -1,7 +1,7 @@
 
-Following list contains setup instructions for server deployment.
+Following list contains setup instructions for server deployment:
 
-* create file: **slavkaone/backend/src/constants.py** containing following
+* create: **slavkaone/backend/src/constants.py** containing following
   * PK = [private key of your account with founds for contract deployment]
   * PROVIDER = [http/s link to your node/provider]
     * If your provider is not POA based remove middleware injection in **/slavkaone/backend/ethereum.py**
@@ -15,9 +15,9 @@ Following list contains setup instructions for server deployment.
   * PASSWORD = [psql password, initialy 'postgres']
   * SECRET_KEY = [your sqlalchemy password]
 
-* in **slavkaone/frontend/src/constants.js**
-  * set your own provider
-  * set serverAddr, if running locally to [yourIP]:5000 otherwise to ''
+* create **slavkaone/frontend/src/constants.js** add:
+  * export const serverAddr = [if running locally to [yourIP]:5000 otherwise to ''];
+  * export const provider = '[your own wss connection to node]';
 
 * in **slavkaone/docker-compose.yml**
   * change all slavka.one for your domain name
